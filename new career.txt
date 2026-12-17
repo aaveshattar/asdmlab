@@ -1,0 +1,226 @@
+I've organized your information into a professional, well-structured format while preserving your original context, experience, technologies, career goals, and job-switch strategy. I've only improved the grammar, clarity, and flow.
+
+Professional Background, Technical Experience & Career Goals
+1. Professional Overview
+
+I am a Java Full Stack Developer with 4 years of professional experience, currently working at Accenture in Pune, Maharashtra, India.
+
+I am originally from a location near Pune, Maharashtra, and completed my engineering education at a Tier-2 college.
+
+My professional experience spans the Healthcare, Banking, and Insurance domains. I previously worked for approximately 3 years in the healthcare domain and am currently working for OP Pohjola, a Finland-based banking and insurance client.
+
+Although my overall experience is in Java Full Stack Development, my current career focus is primarily on Java Backend Development.
+
+2. Current Project Experience
+
+Company: Accenture joined 29 jan 2026
+Client: OP Pohjola, Finland
+Domain: Banking and Insurance
+Total Experience: 4 Years
+Current Location: Pune, Maharashtra, India
+
+Technical Stack and Tools
+Category	Technologies / Tools
+Backend Development	Java, Spring Boot, Microservices Architecture
+API Management	Apigee Management UI, API Proxies, Target Servers, API Products
+Cloud Platforms	AWS, Microsoft Azure
+Containerization	Docker, Kubernetes
+CI/CD	Jenkins
+Version Control	Git, Bitbucket
+API Testing	Postman, Postman Collections
+Monitoring and Logging	Splunk
+Container and Job Management	Rancher (Batch Jobs)
+Credential Management	Hitoshi Vault (LDAP Credentials)
+Secrets Management	CARA Variables
+Project Management	Jira
+Documentation	Confluence
+Development Environment	Visual Studio Code
+AI-Assisted Development	GitHub Copilot, MCP, AI Skills.md
+Enterprise Services	PALA, CASSA Services
+Key Responsibilities and Activities
+
+My current project involves working with enterprise applications and API infrastructure in the banking and insurance domain.
+
+API Management and Cloud Migration
+
+Working with Apigee Management UI for API proxy and configuration management.
+Involved in migrating API proxies and related configurations from AWS to Microsoft Azure.
+Working with target servers, API proxies, API products, and traffic configuration changes.
+Supporting the production deployment of migrated proxies and related components.
+
+Production Deployment and Traffic Migration
+
+Participating in production deployments involving target servers, API proxies, API products, and traffic changes from AWS to Azure.
+Monitoring and analyzing Splunk logs before and after production traffic movement.
+Performing consumer testing and post-deployment validation to verify API functionality.
+Coordinating deployment activities with relevant teams.
+
+Testing and Validation
+
+Using Postman and Postman Collections for API testing.
+Performing testing and validation before production deployments.
+Preparing and attaching test reports as part of the deployment process.
+Conducting consumer testing after deployment and traffic migration.
+
+CI/CD and Deployment Approvals
+
+Working with Jenkins pipelines for deployment activities.
+Following the standard production deployment approval process.
+Obtaining Product Owner (PO) approvals before production deployments.
+Ensuring the required test reports and supporting evidence are attached before deployment.
+Coordinating with the responsible team, which handles Jenkins pipeline approvals for production.
+
+Development and Infrastructure Tools
+
+Using Docker to build and run applications locally.
+Working with Kubernetes for containerized applications.
+Using Rancher for batch-job-related activities.
+Using Hitoshi Vault to store LDAP credentials and CARA variables for secret management.
+Working with Git and Bitbucket for version control.
+Using Jira for task tracking and Confluence for documentation.
+Using Visual Studio Code with GitHub Copilot, MCP, and AI Skills.md to assist with code development and review.
+Working in an environment that uses Spring Boot, microservices architecture, and enterprise services such as PALA and CASSA.
+3. Previous Professional Experience
+
+Domain: Healthcare
+Duration: Approximately 3 Years
+
+Before my current banking and insurance project, I worked in the healthcare domain for approximately three years.
+
+This experience forms part of my overall four years of professional experience in Java Full Stack Development.
+
+4. Current Compensation and Career Situation
+Parameter	Details
+Current Organization	Accenture
+Total Professional Experience	4 Years
+Current CTC	₹15.48 LPA
+Current Location	Pune, Maharashtra
+Job Switch	First Job Switch
+Notice Period	90 Days
+Notice Period Buyout	Strictly Not Allowed
+Current Career Focus	Java Backend Development
+Primary Motivation	Salary Growth and Career Advancement
+5. Job Search Experience and Strategy
+
+I have previously explored and used the following platforms for job applications:
+
+Naukri
+LinkedIn
+Company Career Portals
+
+Since this will be my first job switch, I want to approach the process strategically.
+
+My current organization has a strict 90-day notice period that cannot be bought out, meaning I must serve the complete notice period.
+
+Considering this constraint, my initial plan is to:
+
+Focus on securing an offer from a service-based company that accepts a 90-day notice period.
+Continue exploring opportunities with product-based companies and large Global Capability Centers (GCCs) in parallel.
+Use the notice period strategically to pursue better opportunities while fulfilling my existing employment obligations.
+
+My primary objective is to achieve significant growth in my compensation package, preferably in a Java Backend Development role.
+
+6. Technical Knowledge and Preparation Requirements
+
+Although I have worked with several technologies throughout my professional experience, I currently consider my technical proficiency to be at an average level across most skills.
+
+I recognize that I need to revisit, revise, and strengthen my technical fundamentals before appearing for interviews.
+
+My current focus is on Java Backend Development, and I want to prepare thoroughly for opportunities that align with my experience and offer better compensation.
+
+I would like to strengthen my existing technical knowledge through structured revision, practical implementation, and interview-oriented preparation.
+
+7. Study Availability
+
+I can dedicate the following time to interview preparation:
+
+Schedule	Available Study Time
+Monday to Friday	2 Hours Daily
+Weekends	4–5 Hours
+
+I want to utilize this time effectively to revise my existing skills, strengthen my fundamentals, and prepare for technical interviews.
+
+8. Job Switch Timeline
+
+I do not have a fixed deadline for switching jobs.
+
+I am open to making the switch as soon as I feel adequately prepared, confident in my technical skills, and ready to start applying and attending interviews.
+
+My priority is to prepare properly rather than rush into interviews without sufficient revision.
+
+9. Career Objectives
+
+My primary career objectives are:
+
+Transition into a better-paying Java Backend Developer role.
+Achieve significant growth over my current CTC of ₹15.48 LPA.
+Strengthen my Java, Spring Boot, microservices, and backend development knowledge.
+Prepare effectively for technical interviews.
+Explore opportunities across service-based companies, product-based companies, and large GCCs.
+Manage my strict 90-day notice period strategically.
+Successfully complete my first job switch while maximizing career growth and compensation.
+Overall Career Goal
+
+I am a Java Full Stack Developer with 4 years of experience at Accenture, currently focused on Java Backend Development and working with OP Pohjola in the banking and insurance domain. My experience includes Java, Spring Boot, microservices, Apigee API management, AWS-to-Azure proxy migration, production deployments, API testing, and enterprise development tools.
+
+With a current CTC of ₹15.48 LPA and a mandatory 90-day notice period, I am planning my first job switch. My goal is to strengthen my technical fundamentals, prepare systematically for interviews, and secure a significantly better-paying Java Backend Developer position in a service-based company, product-based organization, or large GCC.
+
+I can dedicate 2 hours on weekdays and 4–5 hours on weekends to preparation and intend to begin actively pursuing opportunities once I am sufficiently prepared.
+
+5. Salary Expectations, Financial Growth & Job-Switch Priorities
+
+My primary motivation for switching jobs is to achieve significant salary growth, while continuing to develop my career as a Java Backend Developer.
+
+I currently have 4 years of professional experience and a CTC of ₹15.48 LPA at Accenture. Since this will be my first job switch, I want to make it financially worthwhile rather than accept a marginal salary increase.
+
+Compensation Goals
+Parameter	Details
+Current CTC	₹15.48 LPA
+Primary Priority	Maximum achievable salary growth
+Initial Target CTC	₹25–30 LPA
+Ambitious Target CTC	₹30–35+ LPA
+Preferred Compensation	Higher fixed salary with a reasonable variable component
+Target Role	Java Backend Developer / Senior Software Engineer
+Target Companies	Product-Based Companies, GCCs, and Service-Based Companies
+Location Preference	Currently based in Pune; open to evaluating suitable opportunities
+Notice Period	90 Days, strictly non-buyable
+
+The salary targets above are proposed goals for my job switch, not confirmed market benchmarks or offers.
+
+Salary-Focused Job-Switch Strategy
+
+My goal is to maximize my compensation based on my experience, technical capabilities, and interview performance.
+
+I do not want to limit myself to a standard percentage-based salary hike. Instead, I want to explore opportunities that offer competitive compensation for Java Backend Developers with approximately four years of experience.
+
+My strategy is to:
+
+Prioritize salary growth: Target roles offering a substantial increase over my current ₹15.48 LPA CTC.
+Focus on Java Backend Development: Strengthen Java, Spring Boot, microservices, SQL, system design, and coding skills to qualify for higher-paying positions.
+Approach service-based companies initially: Explore companies willing to accommodate my mandatory 90-day notice period.
+Target product companies and GCCs in parallel: Pursue opportunities with stronger compensation potential as my technical preparation improves.
+Evaluate the complete compensation structure: Compare fixed salary, variable pay, joining bonus, retention bonus, and other benefits rather than relying solely on headline CTC.
+Avoid rushing into a switch: Prepare thoroughly before actively interviewing, ensuring I can compete for better-paying roles.
+Use the notice period strategically: Continue exploring suitable opportunities during my 90-day notice period while honoring my employment commitments.
+My Long-Term Career Focus
+
+Although compensation growth is my immediate priority, I also want to build stronger technical expertise in Java Backend Development, microservices, distributed systems, and cloud technologies.
+
+I am willing to dedicate consistent time to preparation and improve my current technical proficiency to become eligible for higher-paying engineering roles.
+
+My ultimate objective is to secure the best achievable compensation package for my experience and skills, preferably ₹25–35+ LPA, without compromising long-term technical growth and career opportunities.
+
+Updated Overall Career Goal
+
+I am a Java Full Stack Developer with 4 years of professional experience, currently working at Accenture in Pune for OP Pohjola, a Finland-based banking and insurance client. My experience spans healthcare, banking, and insurance domains, with exposure to Java, Spring Boot, microservices, Apigee API management, AWS-to-Azure migration, production deployments, API testing, and cloud technologies.
+
+I currently earn ₹15.48 LPA and am preparing for my first job switch, with salary growth as my primary priority. I aim to target approximately ₹25–30 LPA initially, with an ambitious goal of ₹30–35+ LPA, depending on the company, role, and interview performance.
+
+My current focus is Java Backend Development. Since I consider my technical skills to be at an average level, I intend to systematically revise my fundamentals and strengthen my coding, backend development, and system design capabilities.
+
+I can dedicate 2 hours daily on weekdays and 4–5 hours on weekends to preparation. I have a strict, non-buyable 90-day notice period, so my initial strategy is to explore service-based companies that accept this joining timeline while simultaneously preparing for opportunities in product-based companies and large GCCs.
+
+My goal is to become technically interview-ready, secure a substantial salary increase, and make a successful first job switch into a stronger Java Backend Engineering role.
+
+
+
